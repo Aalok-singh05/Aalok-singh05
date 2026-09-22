@@ -67,7 +67,7 @@ APIs         Google Calendar · WhatsApp · Cloudinary · JWT
   </a>
   &nbsp;
   <a href="https://leetcode.com/u/AalokDivineChildSingh/">
-    <img src="https://img.shields.io/badge/LeetCode-1350%2B%20Problems-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+    <img src="https://img.shields.io/badge/LeetCode-1400%2B%20Problems-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
   </a>
   &nbsp;
   <a href="https://www.geeksforgeeks.org/profile/alok123ib8k?tab=activity">
